@@ -1,0 +1,401 @@
+<<<<<<< HEAD
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+=======
+# Blue Carbon MRV Dashboard - GitIgnore File
+# This file specifies intentionally untracked files that Git should ignore
+
+# ===================================
+# Dependencies
+# ===================================
+/node_modules
+/.pnp
+.pnp.js
+
+# Yarn Integrity file
+.yarn-integrity
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+<<<<<<< HEAD
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+=======
+# Package lock files (keep only one)
+package-lock.json
+yarn.lock
+
+# ===================================
+# Build & Production
+# ===================================
+/build
+/dist
+*.tgz
+
+# Webpack bundles
+bundle.js*
+*.bundle.js
+*.bundle.css
+
+# ===================================
+# Testing
+# ===================================
+/coverage
+*.lcov
+
+# Jest
+__tests__/coverage/
+.nyc_output
+
+# Cypress
+cypress/videos
+cypress/screenshots
+
+# ===================================
+# Environment Variables
+# ===================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging
+
+# API Keys and secrets
+.secrets
+*.key
+*.pem
+
+# ===================================
+# React Specific
+# ===================================
+# React scripts build
+/build
+
+# Storybook build outputs
+storybook-static
+
+# ===================================
+# Tailwind CSS
+# ===================================
+# Tailwind output (if not using @tailwind directives)
+tailwind.output.css
+
+# ===================================
+# Maps & GIS Data
+# ===================================
+# Leaflet temporary files
+*.tiles
+
+# Large GIS data files
+*.geojson
+*.shp
+*.dbf
+*.shx
+*.prj
+
+# MapBox tokens
+.mapbox
+
+# ===================================
+# Blockchain & Crypto
+# ===================================
+# MetaMask and crypto wallets
+*.wallet
+*.keystore
+
+# Blockchain logs
+blockchain.log
+ganache.log
+
+# Truffle
+/contracts/build/
+
+# Hardhat
+cache/
+artifacts/
+
+# ===================================
+# Logs
+# ===================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===================================
+# Operating System
+# ===================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ===================================
+# IDEs & Editors
+# ===================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ===================================
+# Temporary Files
+# ===================================
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+
+# ===================================
+# Documentation
+# ===================================
+# Generated docs
+/docs/build/
+/docs/.docusaurus/
+
+# ===================================
+# Database & Uploads
+# ===================================
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# Upload directories
+uploads/
+tmp/
+
+# ===================================
+# Version Control
+# ===================================
+# Git
+.git/
+*.orig
+
+# SVN
+.svn/
+
+# ===================================
+# Performance & Monitoring
+# ===================================
+# Web vitals
+.web-vitals.json
+
+# Bundle analyzer
+bundle-analyzer-report.html
+
+# Lighthouse reports
+lighthouse-*.html
+
+# ===================================
+# Development Tools
+# ===================================
+# ESLint cache
+.eslintcache
+
+# Prettier ignore
+.prettierignore
+
+# Stylelint
+.stylelintcache
+
+# Local development
+.local
+
+# ===================================
+# Deployment
+# ===================================
+# Vercel
+.vercel
+
+# Netlify
+.netlify/
+
+# AWS
+.aws/
+
+# Heroku
+.heroku/
+
+# ===================================
+# Project Specific
+# ===================================
+# Government sensitive data
+sensitive-data/
+classified/
+
+# Project documentation drafts
+drafts/
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+
+# Demo data backups
+demo-backup/
+
+# Temporary development files
+temp-*
+dev-*
+test-output/
+
+# ===================================
+# Archives
+# ===================================
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.rar
+*.7z
+
+# ===================================
+# Certificates & Security
+# ===================================
+*.cert
+*.crt
+*.p12
+ssl/
+
+# JWT secrets
+jwt-secret*
+
+# OAuth configs
+oauth-config*
